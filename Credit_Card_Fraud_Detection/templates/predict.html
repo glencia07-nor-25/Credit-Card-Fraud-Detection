@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="page-heading">
+
+    <h1>Fraud Detection</h1>
+
+    <p>Check a transaction using Machine Learning</p>
+
+</section>
+
+<div class="prediction-box">
+
+    <h2>Transaction Analysis</h2>
+
+    <p>
+        Enter a transaction row number from
+        the available dataset.
+    </p>
+
+    <form action="/result" method="POST">
+
+        <label>Transaction Row Number</label>
+
+        <input
+            type="number"
+            name="row_number"
+            min="0"
+            required
+            placeholder="Example: 10">
+
+        <button type="submit">
+            Detect Transaction
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}

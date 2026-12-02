@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="page-heading">
+
+    <h1>Project Dashboard</h1>
+
+    <p>Credit Card Transaction Overview</p>
+
+</section>
+
+<div class="dashboard">
+
+    <div class="stat-card">
+
+        <h3>Total Transactions</h3>
+
+        <h1>{{ total }}</h1>
+
+    </div>
+
+    <div class="stat-card green">
+
+        <h3>Genuine Transactions</h3>
+
+        <h1>{{ genuine }}</h1>
+
+    </div>
+
+    <div class="stat-card red">
+
+        <h3>Fraudulent Transactions</h3>
+
+        <h1>{{ fraud }}</h1>
+
+    </div>
+
+</div>
+
+<div class="content-box">
+
+    <h2>Transaction Summary</h2>
+
+    <p>
+        Total transactions available:
+        <strong>{{ total }}</strong>
+    </p>
+
+    <p>
+        Genuine transactions:
+        <strong>{{ genuine }}</strong>
+    </p>
+
+    <p>
+        Fraudulent transactions:
+        <strong>{{ fraud }}</strong>
+    </p>
+
+</div>
+
+{% endblock %}

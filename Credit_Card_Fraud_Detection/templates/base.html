@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Credit Card Fraud Detection System</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🛡️ FraudGuard
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/">Home</a>
+
+            <a href="/about">About</a>
+
+            <a href="/dashboard">Dashboard</a>
+
+            <a href="/predict">Prediction</a>
+
+            <a href="/contact">Contact</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main Page Content -->
+
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h2>🛡️ FraudGuard</h2>
+
+        <p>Credit Card Fraud Detection System</p>
+
+        <p>Machine Learning Based Fraud Detection</p>
+
+        <p>© 2026 FraudGuard. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript File -->
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
