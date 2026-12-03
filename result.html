@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="page-heading">
+
+    <h1>Detection Result</h1>
+
+</section>
+
+<div class="result-box">
+
+    {% if error %}
+
+        <h2>{{ error }}</h2>
+
+    {% else %}
+
+        <h2>Transaction Analysis Completed</h2>
+
+        <p>Transaction Number: {{ row }}</p>
+
+        <h1 class="{{ status }}">
+            {{ result }}
+        </h1>
+
+        <hr>
+
+        <h3>Actual Dataset Result</h3>
+
+        <p>{{ actual }}</p>
+
+    {% endif %}
+
+    <a href="/predict" class="btn">
+        Check Another Transaction
+    </a>
+
+</div>
+
+{% endblock %}
